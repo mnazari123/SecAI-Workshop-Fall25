@@ -273,7 +273,7 @@ jupyterlab_widgets==3.0.15
 jupytext==1.17.2
 kaggle==1.7.4.5
 kagglehub==0.3.12
-keras==3.10.0
+keras==3.13.2
 keras-hub==0.21.1
 keras-nlp==0.21.1
 keyring==25.6.0
