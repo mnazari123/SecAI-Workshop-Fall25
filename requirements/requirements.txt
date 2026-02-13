@@ -550,7 +550,7 @@ sphinxcontrib-qthelp==2.0.0
 sphinxcontrib-serializinghtml==2.0.0
 SQLAlchemy==2.0.43
 sqlglot==25.20.2
-sqlparse==0.5.3
+sqlparse==0.5.4
 srsly==2.5.1
 sse-starlette==3.0.2
 stanio==0.5.1
